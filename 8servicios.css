@@ -1,0 +1,168 @@
+
+/* SECCIÓN GENERAL DE SERVICIOS */
+.Servicio {
+    position: relative; /* Permite posicionar elementos internos tomando esta sección como referencia */
+    overflow: hidden; /* Evita que elementos o efectos visuales sobresalgan de los límites de la sección */
+}
+
+/* TÍTULO PRINCIPAL DE LA SECCIÓN */
+.Servicio .seccion-titulo {
+    text-align: center; /* Centra el texto del encabezado */
+    max-width: 750px; /* Limita el ancho máximo del encabezado */
+    margin: 0 auto 3rem; /* Centra el bloque horizontalmente y deja espacio debajo */
+}
+
+/* TEXTO PEQUEÑO QUE ACOMPAÑA AL TÍTULO */
+.Servicio .seccion-titulo span {
+    color: var(--azul); /* Aplica el color azul definido en las variables */
+    font-size: 0.82rem; /* Establece un tamaño de letra pequeño */
+    letter-spacing: 2px; /* Aumenta el espacio entre las letras */
+}
+
+/* TÍTULO PRINCIPAL DE SERVICIOS */
+.Servicio .seccion-titulo h2 {
+    font-size: 2.1rem; /* Define el tamaño del título */
+    margin: 0.5rem 0; /* Agrega espacio arriba y abajo */
+    position: relative; /* Permite posicionar elementos decorativos respecto al título */
+}
+
+/* LÍNEA DECORATIVA DEBAJO DEL TÍTULO */
+.Servicio .seccion-titulo h2::after {
+    content: ""; /* Crea un elemento decorativo sin texto */
+    display: block; /* Hace que la línea se comporte como un bloque */
+    width: 65px; /* Establece el ancho de la línea */
+    height: 4px; /* Establece el grosor de la línea */
+    background: var(--azul); /* Aplica el color azul */
+    border-radius: 10px; /* Redondea los extremos de la línea */
+    margin: 12px auto 0; /* La centra y deja espacio respecto al título */
+}
+
+/* DESCRIPCIÓN DE LA SECCIÓN */
+.Servicio .seccion-titulo p {
+    color: #5c6875; /* Establece un tono gris azulado para el texto */
+    font-size: 0.96rem; /* Define el tamaño de la letra */
+    margin-top: 1rem; /* Separa el párrafo del título */
+    line-height: 1.7; /* Aumenta el espacio entre líneas para facilitar la lectura */
+}
+
+/* DISTRIBUCIÓN DE LAS TARJETAS DE SERVICIOS */
+.Servicio .grid-4 {
+    display: grid; /* Activa CSS Grid para organizar las tarjetas */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Crea dos columnas del mismo tamaño */
+    gap: 1.8rem; /* Establece la separación entre las tarjetas */
+    align-items: stretch; /* Hace que las tarjetas se estiren para ocupar la misma altura disponible */
+}
+
+/* DISEÑO GENERAL DE CADA TARJETA */
+.Servicio .card-servicio {
+    position: relative; /* Permite posicionar elementos internos respecto a la tarjeta */
+    background: var(--blanco); /* Establece el fondo blanco */
+    border: 1px solid var(--gris-borde); /* Agrega un borde delgado con el color gris definido */
+    border-radius: 12px; /* Redondea las esquinas de la tarjeta */
+    padding: 2rem; /* Agrega espacio interior entre el contenido y los bordes */
+    height: 100%; /* Hace que la tarjeta ocupe toda la altura disponible */
+    overflow: hidden; /* Evita que los elementos internos sobresalgan de la tarjeta */
+    box-shadow: 0 5px 18px rgba(0, 31, 63, 0.05); /* Agrega una sombra suave */
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease; /* Suaviza los cambios de posición, sombra y color del borde */
+}
+
+/* FRANJA DECORATIVA SUPERIOR DE CADA TARJETA */
+.Servicio .card-servicio::before {
+    content: ""; /* Crea un elemento decorativo sin texto */
+    position: absolute; /* Permite colocarlo en una posición específica dentro de la tarjeta */
+    top: 0; /* Lo coloca en el borde superior */
+    left: 0; /* Lo coloca desde el borde izquierdo */
+    width: 100%; /* Hace que ocupe todo el ancho de la tarjeta */
+    height: 4px; /* Define el grosor de la franja */
+    background: linear-gradient(
+        90deg,
+        var(--azul-oscuro),
+        #3b9eff
+    ); /* Crea un degradado horizontal entre dos tonos de azul */
+}
+
+/* EFECTO AL PASAR EL CURSOR SOBRE UNA TARJETA */
+.Servicio .card-servicio:hover {
+    transform: translateY(-6px); /* Eleva la tarjeta 6 píxeles */
+    border-color: #91bde8; /* Cambia el color del borde */
+    box-shadow: 0 12px 28px rgba(0, 86, 179, 0.12); /* Aumenta la sombra para destacar la tarjeta */
+}
+
+/* ICONO DE CADA SERVICIO */
+.Servicio .card-servicio > i {
+    width: 55px; /* Define el ancho del espacio del icono */
+    height: 55px; /* Define la altura del espacio del icono */
+    display: flex; /* Activa Flexbox para centrar el icono */
+    align-items: center; /* Centra el icono verticalmente */
+    justify-content: center; /* Centra el icono horizontalmente */
+    background: var(--azul-claro); /* Establece un fondo azul claro */
+    color: var(--azul); /* Cambia el color del icono a azul */
+    border-radius: 12px; /* Redondea el fondo del icono */
+    font-size: 1.9rem; /* Define el tamaño del icono */
+    margin-bottom: 1.2rem; /* Separa el icono del contenido que viene debajo */
+}
+
+/* TÍTULO DE CADA TARJETA */
+.Servicio .card-servicio h3 {
+    color: var(--azul-oscuro); /* Aplica el azul oscuro al título */
+    font-size: 1.22rem; /* Define el tamaño del título */
+    font-weight: 750; /* Establece el grosor de la letra */
+    line-height: 1.4; /* Define la separación entre líneas */
+    margin-bottom: 0.8rem; /* Deja espacio debajo del título */
+}
+
+/* DESCRIPCIÓN DE CADA SERVICIO */
+.Servicio .card-servicio p {
+    color: #536171; /* Establece un tono gris azulado */
+    font-size: 0.92rem; /* Define el tamaño del texto */
+    line-height: 1.75; /* Mejora la separación entre líneas */
+    margin-bottom: 1.2rem; /* Separa el párrafo del contenido siguiente */
+}
+
+/* SUBTÍTULOS DENTRO DE LAS TARJETAS */
+.Servicio .card-servicio h4 {
+    color: var(--azul); /* Aplica el color azul */
+    font-size: 0.92rem; /* Define el tamaño del subtítulo */
+    font-weight: 700; /* Hace que el texto aparezca en negrita */
+    margin: 1.3rem 0 0.8rem; /* Agrega espacio arriba y abajo */
+    padding-bottom: 0.6rem; /* Separa el texto de la línea inferior */
+    border-bottom: 1px solid var(--gris-borde); /* Agrega una línea debajo del subtítulo */
+}
+
+/* LISTAS DENTRO DE LAS TARJETAS */
+.Servicio .card-servicio ul {
+    list-style: none; /* Elimina las viñetas predeterminadas del navegador */
+    padding: 0; /* Elimina el espacio interior predeterminado */
+    margin: 0; /* Elimina los márgenes predeterminados */
+}
+
+/* CADA ELEMENTO DE LAS LISTAS */
+.Servicio .card-servicio ul li {
+    position: relative; /* Permite posicionar la viñeta personalizada respecto al elemento */
+    padding-left: 1.3rem; /* Deja espacio a la izquierda para la viñeta */
+    margin-bottom: 0.7rem; /* Separa cada elemento de la lista */
+    color: #384655; /* Establece el color del texto */
+    font-size: 0.88rem; /* Define el tamaño de la letra */
+    line-height: 1.6; /* Establece la separación entre líneas */
+}
+
+/* VIÑETA PERSONALIZADA DE CADA ELEMENTO */
+.Servicio .card-servicio ul li::before {
+    content: ""; /* Crea un elemento decorativo sin texto */
+    position: absolute; /* Permite ubicar la viñeta dentro del elemento de la lista */
+    left: 0; /* La coloca en el extremo izquierdo */
+    top: 0.65rem; /* Ajusta su posición vertical */
+    width: 7px; /* Define el ancho de la viñeta */
+    height: 7px; /* Define la altura de la viñeta */
+    background: var(--azul); /* Aplica el color azul */
+    border-radius: 50%; /* Convierte el elemento en un círculo */
+}
+
+/* TARJETAS QUE NO CONTIENEN LISTAS */
+.Servicio .card-servicio:not(:has(ul)) {
+    display: flex; /* Activa Flexbox dentro de la tarjeta */
+    flex-direction: column; /* Organiza el contenido verticalmente */
+    justify-content: flex-start; /* Mantiene el contenido alineado desde la parte superior */
+}

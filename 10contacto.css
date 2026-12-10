@@ -1,0 +1,71 @@
+
+/* SECCIÓN GENERAL DE CONTACTO */
+.Contacto {
+    display: block; /* Hace que la sección se comporte como un elemento de bloque */
+    width: 100%; /* Ocupa todo el ancho disponible */
+    margin: 2.5rem auto; /* Agrega espacio arriba y abajo, y centra horizontalmente si existe espacio disponible */
+    clear: both; /* Evita que la sección se coloque junto a elementos que tengan float */
+}
+
+/* DISTRIBUCIÓN DEL CONTENIDO DE CONTACTO */
+.contacto-grid {
+    display: grid; /* Activa CSS Grid para organizar los elementos */
+    grid-template-columns: 1fr; /* Establece una sola columna que ocupa todo el espacio disponible */
+    gap: 2rem; /* Separa los elementos del contenedor */
+    align-items: start; /* Alinea los elementos al inicio vertical de sus celdas */
+    margin-bottom: 2.5rem; /* Deja espacio debajo del contenedor */
+}
+
+/* TEXTO DE LA DIRECCIÓN */
+.direccion {
+    font-size: 1.02rem; /* Define el tamaño de la letra */
+    margin-bottom: 1.5rem; /* Separa la dirección del contenido siguiente */
+}
+
+/* ICONOS DE LA DIRECCIÓN */
+.direccion i {
+    color: var(--azul); /* Aplica el color azul al icono */
+    font-size: 1.2rem; /* Define el tamaño del icono */
+}
+
+/* TÍTULOS H4 DE LA SECCIÓN DE CONTACTO */
+.Contacto h4 {
+    color: var(--azul-oscuro); /* Aplica el color azul oscuro al título */
+    margin-bottom: 0.8rem; /* Agrega espacio debajo del título */
+}
+
+/* CONTENEDOR DE LÍMITES O REFERENCIAS */
+.limites-grid {
+    list-style: none; /* Elimina las viñetas predeterminadas de la lista */
+    display: grid; /* Activa CSS Grid para organizar los elementos */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Crea columnas adaptables con un mínimo de 200px */
+    gap: 0.8rem; /* Establece la separación entre los elementos */
+}
+
+/* CADA ELEMENTO DE LA LISTA DE LÍMITES */
+.limites-grid li {
+    background: var(--azul-claro); /* Establece un fondo azul claro */
+    padding: 0.75rem 1rem; /* Agrega espacio interior: arriba y abajo, y a los lados */
+    border-radius: 6px; /* Redondea las esquinas */
+    border-left: 3px solid var(--negro); /* Agrega una línea vertical oscura en el lado izquierdo */
+    font-size: 0.92rem; /* Define el tamaño del texto */
+}
+
+/* CONTENEDOR DEL MAPA */
+.mapa-contenedor {
+    width: 100%; /* Hace que el mapa ocupe todo el ancho disponible */
+    height: 340px; /* Establece la altura del contenedor del mapa */
+    border-radius: 10px; /* Redondea las esquinas del contenedor */
+    overflow: hidden; /* Evita que el mapa sobresalga de las esquinas redondeadas */
+    border: 2px solid var(--negro); /* Agrega un borde oscuro alrededor del mapa */
+    box-shadow: 0 4px 14px rgba(0, 31, 63, 0.1); /* Agrega una sombra suave */
+    margin-top: 1.5rem; /* Separa el mapa del contenido anterior */
+}
+
+/* MAPA INSERTADO MEDIANTE UN IFRAME */
+.mapa-contenedor iframe {
+    width: 100%; /* Hace que el mapa ocupe todo el ancho del contenedor */
+    height: 100%; /* Hace que el mapa ocupe toda la altura del contenedor */
+    border: 0; /* Elimina el borde predeterminado del iframe */
+    display: block; /* Evita espacios adicionales que pueden aparecer debajo de elementos en línea */
+}

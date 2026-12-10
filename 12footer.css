@@ -1,0 +1,63 @@
+
+/* PIE DE PÁGINA GENERAL */
+footer {
+    background-color: var(--negro); /* Establece el fondo oscuro del pie de página */
+    color: var(--blanco); /* Define el color blanco para los textos */
+    padding: 3rem 1.5rem 1.5rem; /* Agrega espacio interior: arriba, laterales y abajo */
+    border-top: 3px solid var(--azul); /* Agrega una línea azul en la parte superior */
+}
+
+/* CONTENEDOR DE LAS COLUMNAS DEL FOOTER */
+.footer-container {
+    max-width: 1150px; /* Limita el ancho máximo del contenido */
+    margin: 0 auto; /* Centra el contenedor horizontalmente */
+    display: grid; /* Activa CSS Grid para distribuir las columnas */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Crea columnas adaptables de al menos 250px */
+    gap: 2rem; /* Establece la separación entre las columnas */
+    margin-bottom: 2rem; /* Deja espacio debajo del contenedor */
+}
+
+/* TÍTULOS DE CADA COLUMNA */
+.footer-col h4 {
+    font-size: 1.1rem; /* Define el tamaño del título */
+    margin-bottom: 1rem; /* Agrega espacio debajo del título */
+    color: var(--blanco); /* Establece el color blanco */
+    border-bottom: 2px solid var(--azul); /* Agrega una línea azul debajo del título */
+    display: inline-block; /* Permite que el borde inferior tenga el ancho del texto */
+    padding-bottom: 0.3rem; /* Separa el texto de la línea inferior */
+}
+
+/* PÁRRAFOS DE CADA COLUMNA */
+.footer-col p {
+    font-size: 0.85rem; /* Define un tamaño de letra pequeño */
+    opacity: 0.85; /* Reduce ligeramente la intensidad visual del texto */
+    line-height: 1.7; /* Aumenta el espacio entre las líneas */
+}
+
+/* PARTE INFERIOR DEL FOOTER */
+.footer-bottom {
+    max-width: 1150px; /* Limita el ancho máximo del contenido inferior */
+    margin: 0 auto; /* Centra el contenido horizontalmente */
+    padding-top: 1.5rem; /* Agrega espacio encima del contenido */
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Agrega una línea divisoria blanca semitransparente */
+    text-align: center; /* Centra el texto */
+    font-size: 0.8rem; /* Define un tamaño de letra pequeño */
+    opacity: 0.6; /* Reduce la intensidad visual del texto */
+}
+
+/* INSTAGRAM */
+.footer-instagram {
+    margin-top: 0.8rem; /* Agrega espacio encima del enlace de Instagram */
+}
+
+/* ENLACE DE INSTAGRAM */
+.footer-instagram a {
+    color: var(--blanco); /* Establece el color blanco del enlace */
+    text-decoration: none; /* Elimina el subrayado predeterminado del enlace */
+    transition: color 0.3s ease; /* Suaviza el cambio de color */
+}
+
+/* EFECTO AL PASAR EL CURSOR SOBRE INSTAGRAM */
+.footer-instagram a:hover {
+    color: #3b9eff; /* Cambia el color del enlace a azul claro */
+}

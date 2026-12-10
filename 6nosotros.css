@@ -1,0 +1,97 @@
+/* SECCIÓN NOSOTROS */
+
+.nosotros-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* INFORMACIÓN INSTITUCIONAL */
+
+.nosotros-info > p {
+    margin-bottom: 1.5rem;
+}
+
+/* MISIÓN Y VISIÓN */
+
+.mision-vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.mision-vision article {
+    background: var(--azul-claro);
+    padding: 1.2rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--azul);
+    margin-bottom: 0;
+}
+
+.mision-vision h3 {
+    color: var(--azul-oscuro);
+    font-size: 1.05rem;
+    margin-bottom: 0.3rem;
+}
+
+/* GALERÍA FOTOGRÁFICA */
+
+.nosotros-galeria {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    height: 400px;
+}
+
+/* TARJETA FOTOGRÁFICA */
+
+.foto-card {
+    background: var(--negro);
+    color: var(--blanco);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    height: 100%;
+}
+
+/* IMAGEN */
+
+.foto-card img {
+    width: 100%;
+    height: 90%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* DESCRIPCIÓN DE LA FOTOGRAFÍA */
+
+.foto-card figcaption {
+    padding: 0.7rem;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+/* SUBTÍTULOS */
+
+.subtitulo {
+    margin: 2rem 0 1rem;
+    color: var(--azul-oscuro);
+}
+
+/* ESTRUCTURA ORGANIZATIVA */
+
+.card-simple {
+    background: var(--azul-claro);
+    padding: 1.4rem;
+    border-radius: 8px;
+    border: 1px solid var(--gris-borde);
+}
+
+.card-simple strong {
+    color: var(--azul-oscuro);
+    display: block;
+    margin-bottom: 0.3rem;
+}

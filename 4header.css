@@ -1,0 +1,76 @@
+/* ENCABEZADO */
+
+header {
+    background: var(--negro);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--azul);
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+.menu {
+    max-width: 1150px;
+    margin: auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* LOGOTIPO */
+
+.logo {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo span {
+    color: #3b9eff;
+}
+
+/* OPCIONES DEL MENÚ */
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    flex-wrap: wrap;
+}
+
+/* ENLACES */
+
+.menu ul a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 500;
+    transition: color 0.25s;
+}
+
+.menu ul a:hover {
+    color: #3b9eff;
+}
+
+/* BOTÓN DE CITAS */
+
+.nav-cta {
+    background: var(--azul);
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    font-weight: 600 !important;
+}
+
+.nav-cta:hover {
+    background: #004494;
+    color: var(--blanco) !important;
+}

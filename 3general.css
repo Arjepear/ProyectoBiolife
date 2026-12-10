@@ -1,0 +1,61 @@
+/* ESTILOS GENERALES */
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--negro);
+    background: var(--azul-claro);
+    line-height: 1.65;
+}
+
+/* SECCIONES */
+
+main section {
+    max-width: 1150px;
+    margin: 2.5rem auto;
+    padding: 3rem 2.5rem;
+    background: var(--blanco);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 31, 63, 0.06);
+}
+
+/* TÍTULOS DE SECCIÓN */
+
+.seccion-titulo {
+    margin-bottom: 2rem;
+}
+
+.seccion-titulo span {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--azul);
+    display: block;
+}
+
+.seccion-titulo h2 {
+    font-size: 1.9rem;
+    color: var(--azul-oscuro);
+    margin-top: 0.2rem;
+}
+
+/* CUADRÍCULAS */
+
+.estructura-grid,
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.2rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+}

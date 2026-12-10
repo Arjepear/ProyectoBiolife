@@ -1,0 +1,98 @@
+
+/* CONTENEDOR PRINCIPAL DEL FORMULARIO */
+.contact-form-container {
+    background: var(--azul-claro); /* Establece un fondo azul claro */
+    padding: 2rem; /* Agrega espacio interior entre el contenido y los bordes */
+    border-radius: 10px; /* Redondea las esquinas del formulario */
+    border: 1px solid var(--gris-borde); /* Agrega un borde delgado de color gris */
+    width: 100%; /* Permite que el formulario ocupe todo el ancho disponible */
+    max-width: 800px; /* Establece un ancho máximo de 800 píxeles */
+    margin: 2rem auto; /* Agrega espacio vertical y centra el formulario horizontalmente */
+}
+
+/* TÍTULO DEL FORMULARIO */
+.contact-form-container h3 {
+    color: var(--azul-oscuro); /* Aplica el color azul oscuro al título */
+    margin-bottom: 1.2rem; /* Deja espacio debajo del título */
+    font-size: 1.3rem; /* Define el tamaño de la letra */
+}
+
+/* CONTENEDOR INDIVIDUAL DE CADA CAMPO */
+.form-group {
+    margin-bottom: 1rem; /* Separa cada grupo de campos */
+    display: flex; /* Activa Flexbox para organizar los elementos */
+    flex-direction: column; /* Coloca la etiqueta y el campo uno debajo del otro */
+    gap: 0.4rem; /* Establece la separación entre la etiqueta y el campo */
+}
+
+/* ETIQUETAS DE LOS CAMPOS */
+.form-group label {
+    font-size: 0.9rem; /* Define el tamaño de la letra */
+    font-weight: 600; /* Hace que el texto tenga mayor grosor */
+    color: var(--negro); /* Aplica el color negro */
+}
+
+/* CAMPOS DE TEXTO, LISTAS DESPLEGABLES Y ÁREAS DE TEXTO */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 0.75rem; /* Agrega espacio interior para que el texto no quede pegado a los bordes */
+    border-radius: 6px; /* Redondea las esquinas de los campos */
+    border: 1px solid var(--gris-borde); /* Agrega un borde gris delgado */
+    font-size: 0.95rem; /* Define el tamaño del texto */
+    font-family: inherit; /* Hace que los campos utilicen la misma fuente que el elemento que los contiene */
+    background: var(--blanco); /* Establece un fondo blanco */
+}
+
+/* EFECTO CUANDO EL USUARIO SELECCIONA UN CAMPO */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none; /* Elimina el contorno predeterminado del navegador */
+    border-color: var(--azul); /* Cambia el borde a azul para indicar qué campo está seleccionado */
+}
+
+
+/* TEXTO DE AYUDA DEL FORMULARIO */
+.ayuda-formulario {
+    font-size: 0.85rem; /* Define un tamaño de letra pequeño */
+    color: #64748b; /* Aplica un tono gris azulado */
+    margin-bottom: 0.8rem; /* Deja espacio debajo del texto */
+}
+
+/* CONTENEDOR DE LAS OPCIONES DE SERVICIOS */
+.servicios-opciones {
+    display: grid; /* Activa CSS Grid para organizar las opciones */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Distribuye las opciones en dos columnas iguales */
+    gap: 0.7rem; /* Establece la separación entre las opciones */
+    margin-top: 0.5rem; /* Agrega espacio encima del contenedor */
+}
+
+/* DISEÑO DE CADA OPCIÓN DE SERVICIO */
+.opcion-servicio {
+    display: flex; /* Activa Flexbox para organizar el contenido */
+    align-items: center; /* Centra verticalmente el texto y la casilla */
+    gap: 0.65rem; /* Separa la casilla de selección del texto */
+    padding: 0.8rem; /* Agrega espacio interior */
+    background: var(--blanco); /* Establece un fondo blanco */
+    border: 1px solid var(--gris-borde); /* Agrega un borde gris */
+    border-radius: 7px; /* Redondea las esquinas */
+    font-size: 0.88rem; /* Define el tamaño del texto */
+    cursor: pointer; /* Cambia el cursor para indicar que se puede hacer clic */
+    transition: 0.2s ease; /* Suaviza los cambios visuales */
+}
+
+/* EFECTO AL PASAR EL CURSOR SOBRE UNA OPCIÓN */
+.opcion-servicio:hover {
+    border-color: var(--azul); /* Cambia el borde a azul */
+    background: var(--azul-claro); /* Cambia el fondo a azul claro */
+}
+
+/* CASILLAS DE SELECCIÓN DE SERVICIOS */
+.opcion-servicio input {
+    width: 17px; /* Define el ancho de la casilla */
+    height: 17px; /* Define la altura de la casilla */
+    accent-color: var(--azul); /* Cambia el color de la casilla cuando está seleccionada */
+    cursor: pointer; /* Indica que la casilla es interactiva */
+    flex-shrink: 0; /* Evita que la casilla se encoja si falta espacio */
+}

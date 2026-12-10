@@ -1,0 +1,406 @@
+
+
+
+/* RESPONSIVE GENERAL */
+
+/* TABLETS Y PANTALLAS MEDIANAS */
+
+@media (max-width: 1024px) {
+
+    body:not(.manual-page) main section {
+        padding: 2.5rem 2rem;
+    }
+
+    /* INICIO */
+
+    .inicio {
+        gap: 1.8rem;
+    }
+
+    /* NOSOTROS */
+
+    .nosotros-grid {
+        gap: 1.5rem;
+    }
+
+    .nosotros-galeria {
+        height: 350px;
+    }
+
+    /* ESPECIALIDADES */
+
+    .Especialidad {
+        padding: 4rem 4% 3rem;
+    }
+
+    .Especialidad .grid-2 {
+        gap: 1.5rem;
+    }
+
+    .card-destacada {
+        height: 330px;
+    }
+
+    /* SERVICIOS */
+
+    .Servicio .card-servicio {
+        padding: 1.5rem;
+    }
+
+    /* FORMULARIO */
+
+    .contact-form-container {
+        max-width: 750px;
+    }
+}
+
+/* TABLETS Y MÓVILES GRANDES */
+
+@media (max-width: 850px) {
+
+    .inicio,
+    .nosotros-grid,
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* INICIO */
+
+    .inicio {
+        text-align: center;
+    }
+
+    .botones {
+        justify-content: center;
+    }
+
+    .hero-valores {
+        width: 100%;
+    }
+
+    /* NOSOTROS */
+
+    .nosotros-galeria {
+        max-width: 550px;
+        margin: 0 auto;
+    }
+
+    /* SERVICIOS */
+
+    .Servicio .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+
+    .Servicio .seccion-titulo h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* TABLETS PEQUEÑAS */
+
+@media (max-width: 768px) {
+
+    /* NAVEGACIÓN */
+
+    .menu {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .menu ul {
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    /* ESPECIALIDADES */
+
+    .Especialidad {
+        padding: 6rem 5% 2rem;
+    }
+
+    .Especialidad .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .card-destacada {
+        height: 320px;
+    }
+
+    /* SECCIONES GENERALES */
+
+    body:not(.manual-page) main > section {
+        margin: 1.5rem auto;
+        width: calc(100% - 1.5rem);
+    }
+
+    /* FORMULARIO */
+
+    .contact-form-container {
+        padding: 1.5rem;
+    }
+
+    /* PIE DE PÁGINA */
+
+    .footer-container {
+        gap: 1.5rem;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 550px) {
+
+    /* SECCIONES GENERALES */
+
+    body:not(.manual-page) main section {
+        padding: 2rem 1.3rem;
+        margin: 1.2rem 0.8rem;
+    }
+
+    /* INICIO */
+
+    .inicio h1 {
+        font-size: 1.7rem;
+    }
+
+    .inicio p {
+        font-size: 0.92rem;
+    }
+
+    .botones {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* NOSOTROS */
+
+    .mision-vision {
+        grid-template-columns: 1fr;
+    }
+
+    .nosotros-galeria {
+        height: 280px;
+        width: 100%;
+    }
+
+    /* SERVICIOS */
+
+    .Servicio .grid-4 {
+        grid-template-columns: 1fr;
+        gap: 1.3rem;
+    }
+
+    .Servicio .seccion-titulo {
+        margin-bottom: 2rem;
+    }
+
+    .Servicio .seccion-titulo h2 {
+        font-size: 1.6rem;
+    }
+
+    .Servicio .card-servicio h3 {
+        font-size: 1.12rem;
+    }
+
+    .Servicio .card-servicio ul li {
+        font-size: 0.87rem;
+    }
+
+    /* FORMULARIO */
+
+    .servicios-opciones {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-container {
+        padding: 1.2rem;
+    }
+
+    .contact-form-container h3 {
+        font-size: 1.15rem;
+    }
+
+    /* CONTACTO */
+
+    .mapa-contenedor {
+        height: 280px;
+    }
+
+    /* NAVEGACIÓN */
+
+    .menu {
+        padding: 1rem;
+    }
+
+    .menu ul {
+        gap: 0.8rem;
+    }
+
+    .menu ul a {
+        font-size: 0.85rem;
+    }
+
+    /* PIE DE PÁGINA */
+
+    body:not(.manual-page) > footer {
+        padding: 2rem 1.2rem 1rem;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 400px) {
+
+    /* INICIO */
+
+    .inicio h1 {
+        font-size: 1.5rem;
+    }
+
+    /* NAVEGACIÓN */
+
+    .menu ul {
+        gap: 0.6rem;
+    }
+
+    .menu ul a {
+        font-size: 0.78rem;
+    }
+
+    /* ESPECIALIDADES */
+
+    .Especialidad {
+        padding: 5rem 4% 2rem;
+    }
+
+    .card-destacada {
+        height: 300px;
+    }
+
+    .flip-card-front {
+        padding: 1.3rem;
+    }
+
+    /* SERVICIOS */
+
+    .Servicio .card-servicio {
+        padding: 1.2rem;
+    }
+
+    /* NOSOTROS */
+
+    .nosotros-galeria {
+        height: 250px;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+.card-destacada:focus-visible {
+    outline: 3px solid var(--azul);
+    outline-offset: 5px;
+}
+
+/* RESPONSIVE DEL MANUAL DE USUARIO */
+
+/* TABLETS */
+
+@media (max-width: 768px) {
+
+    .manual-page > header {
+        padding: 3rem 1.2rem;
+    }
+
+    .manual-page > header h1 {
+        font-size: 2.1rem;
+    }
+
+    .manual-page > main {
+        margin: 2rem auto;
+        padding: 0 1rem;
+    }
+
+    .manual-page > main > section {
+        padding: 1.7rem;
+        margin-bottom: 1.4rem;
+    }
+
+    .manual-page > main > section h2 {
+        font-size: 1.3rem;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 550px) {
+
+    .manual-page > header {
+        padding: 2.5rem 1rem;
+    }
+
+    .manual-page > header h1 {
+        font-size: 1.7rem;
+    }
+
+    .manual-page > header p {
+        font-size: 0.88rem;
+    }
+
+    .manual-page > main {
+        margin: 1.5rem auto;
+        padding: 0 0.8rem;
+    }
+
+    .manual-page > main > section {
+        padding: 1.3rem;
+        border-radius: 9px;
+        margin-bottom: 1.2rem;
+    }
+
+    .manual-page > main > section h2 {
+        font-size: 1.15rem;
+    }
+
+    .manual-page > main > section p,
+    .manual-page > main > section li {
+        font-size: 0.88rem;
+    }
+
+    .manual-page > main > section ul,
+    .manual-page > main > section ol {
+        padding-left: 1.2rem;
+    }
+
+    .manual-page > main > footer {
+        padding: 1.5rem 1rem;
+        margin-top: 2rem;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 380px) {
+
+    .manual-page > header h1 {
+        font-size: 1.5rem;
+    }
+
+    .manual-page > main > section {
+        padding: 1.1rem;
+    }
+
+    .manual-page > main > section h2 {
+        font-size: 1.05rem;
+    }
+}
+
